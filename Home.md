@@ -1,1 +1,1 @@
-Welcome to the CryptoCurrency-and-Sock-Market-Dynamics wiki!
+Welcome to the Crypto-Currency-and-Sock-Market-Dynamics wiki!
