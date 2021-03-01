@@ -19,7 +19,3 @@
 ## Objectives 
 The purpose of this project is to analyze the trend of the major investment tools, and to identify the major factors that affects the price fluctuations of crypto currencies in backdrop of recent global crisis. The study compares the fluctuations in stock prices, crypto currencies, mutual funds against the S&P Index, and the bond Index, and seeks to find out the best way to diversify one’s Investment portfolio. 
  
-# Data 
-## Source of the Data
-## Structure of the Data 
-## Data Cleaning
