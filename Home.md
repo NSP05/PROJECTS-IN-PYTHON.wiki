@@ -1,1 +1,3 @@
-Welcome to the Crypto-Currency-and-Sock-Market-Dynamics wiki!
+Welcome to the Projects in Python wiki! 
+
+This Section shows the details of all projects done in Python.
