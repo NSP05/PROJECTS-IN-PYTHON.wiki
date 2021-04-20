@@ -1,5 +1,6 @@
 # Executive Report  
-            The purpose of this project is to formulate a model that can predict fraudulent transactions from the given set of transactions.
+            The purpose of this project is to formulate a model that can predict fraudulent 
+             transactions from the given set of transactions.
 
 # About the Data 
 
@@ -25,6 +26,13 @@ Based on the EDA the following steps were taken
 * The dimension was reduced in different iterations using VIF, Decision Tree and Random Forrest Classification. 
 * Based on the dimension reduction techniques, the variables 'Class','V4','V10','V11','V12','V14','V16','V17','V19','V20','V27','scaled_amount','scaled_time' are selected for the formulating the model
 
-# Model on Balanced Data, 
+# Model on Balanced Data 
 * Four classifiers were fitted in the New_df with the selected variables. 
-* Y= 'Class' X= rest of the variables
+* Y= 'Class' X= rest of the variables 
+***
+Classifiers:
+***
+> * Logistic Regression Cross Validation Score:  93.65% 
+> * Knears Neighbors Cross Validation Score 93.14%
+> * Support Vector Classifier Cross Validation Score 92.76%
+> * DecisionTree Classifier Cross Validation Score 91.23% 
