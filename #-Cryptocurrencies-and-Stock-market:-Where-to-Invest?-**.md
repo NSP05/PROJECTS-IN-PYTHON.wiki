@@ -1,11 +1,7 @@
-      # Cryptocurrencies and Stock market: Where to Invest? ** 
-
-#   Cryptocurrencies and Stock market: Where to Invest? 
-
-
+      
 # About the Study
 
-> _This report encompasses the trend analysis of major stocks, crypto currencies and mutual funds, and a detailed Multiple regression models that explains the impact of stocks and mutual funds on Crypto currencies._ 
+> _This report encompasses the trend analysis of major stocks, crypto currencies and mutual funds, and a detailed Multiple regression models that explains the impact of stocks and mutual funds on Crypto currencies.  
 
 # 
 
